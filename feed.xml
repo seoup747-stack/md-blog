@@ -5,7 +5,16 @@
     <link>https://seoup747-stack.github.io/md-blog</link>
     <description>마크다운으로 쓰고 정적으로 배포하는 블로그</description>
     <language>ko</language>
-    <lastBuildDate>Tue, 01 Dec 2026 23:07:16 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 23:07:00 GMT</lastBuildDate>
+    <item>
+      <title>미국 증시 브리핑 · 2026-12-03</title>
+      <link>https://seoup747-stack.github.io/md-blog/post.html?slug=us-market-2026-12-03</link>
+      <guid isPermaLink="false">us-market-2026-12-03</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+      <description>최근 거래일(12/2) 다우는 0.63% 올라 7거래일 연속 상승했지만 나스닥·S&amp;P500은 엔비디아 SEC 조사 여파로 기술주 약세에 소폭 하락. 금요일 11월 고용보고서와 다음 주 12월 FOMC(12/8~9)를 앞둔 관전 포인트 정리.</description>
+      <category>미국증시</category>
+      <category>시황브리핑</category>
+    </item>
     <item>
       <title>미국 증시 브리핑 · 2026-12-02</title>
       <link>https://seoup747-stack.github.io/md-blog/post.html?slug=us-market-2026-12-02</link>
