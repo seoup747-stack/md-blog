@@ -277,6 +277,23 @@ footer a {
 }
 footer a:hover { text-shadow: 0 0 8px var(--neon-cyan); }
 
+/* 첫 화면 하단 사무소 안내 */
+.office-info {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.3rem 0.8rem;
+  margin-bottom: 1rem;
+  padding-top: 2rem;
+  border-top: 1px solid var(--border);
+  color: var(--text);
+  font-size: 1rem;
+  font-style: normal;
+}
+.office-info > a { text-decoration: underline; }
+.office-info span { text-wrap: balance; }
+.office-info .site-phone { color: inherit; }
+
 /* ==========================================================================
    글 목록 (index.html) — 카드 그리드
    ========================================================================== */
