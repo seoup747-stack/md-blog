@@ -1,6 +1,18 @@
 {
   "posts": [
     {
+      "slug": "inventory-disposal",
+      "title": "안 팔리는 재고, 버리기 전에 증거부터 남기세요",
+      "thumb": "안 팔리는 재고\n버리기 전에",
+      "date": "2026-12-27",
+      "file": "inventory-disposal.md",
+      "summary": "연말에 재고를 폐기할 때 비용으로 인정받기 위해 남길 증거와 값만 낮추는 방법을 정리했습니다.",
+      "tags": [
+        "제조업",
+        "김포세무회계사무소"
+      ]
+    },
+    {
       "slug": "outsourcing-invoice",
       "title": "외주가공비, 세금계산서 없이 송금만 했다면",
       "thumb": "외주가공비\n송금만 했다면?",
