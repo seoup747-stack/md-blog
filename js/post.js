@@ -85,7 +85,7 @@
       var raw = await res.text();
       var bodyHtml = window.parseMarkdown(raw);
 
-      document.title = post.title + " · md-blog";
+      document.title = post.title + " · 김포세무회계사무소";
       document.getElementById("post-article").innerHTML =
         '<header class="post-header">' +
         '<div class="post-meta">' +

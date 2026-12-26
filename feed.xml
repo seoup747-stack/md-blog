@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0">
   <channel>
-    <title>md-blog</title>
+    <title>김포세무회계사무소</title>
     <link>https://seoup747-stack.github.io/md-blog</link>
     <description>마크다운으로 쓰고 정적으로 배포하는 블로그</description>
     <language>ko</language>
-    <lastBuildDate>Sat, 26 Dec 2026 15:40:36 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 15:50:53 GMT</lastBuildDate>
     <item>
       <title>공장 고철 판매대금, 일반 통장으로 받으면 가산세 10%</title>
       <link>https://seoup747-stack.github.io/md-blog/post.html?slug=factory-scrap-sales</link>
