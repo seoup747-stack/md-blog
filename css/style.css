@@ -290,8 +290,9 @@ footer a:hover { text-shadow: 0 0 8px var(--neon-cyan); }
   font-size: 1rem;
   font-style: normal;
 }
-.office-info > a { text-decoration: underline; }
+.office-info a:not(.site-phone) { text-decoration: underline; }
 .office-info span { text-wrap: balance; }
+.office-info .office-map { flex-basis: 100%; } /* 항상 다음 줄 */
 .office-info .site-phone { color: inherit; }
 
 /* ==========================================================================
