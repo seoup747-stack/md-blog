@@ -134,6 +134,7 @@
   var HOME_SECTIONS = [
     { title: "미국 증시 브리핑", tag: "미국증시", limit: 3 },
     { title: "카드뉴스", tag: "카드뉴스", limit: 3 },
+    { title: "제조업 세무", tag: "제조업", limit: 3 },
   ];
 
   function setTag(tag) {
