@@ -22,6 +22,20 @@
     );
   }
 
+  // 세무 상담과 이어지는 카드뉴스 글에만 붙인다(증시 브리핑 등에는 표시하지 않음).
+  function renderConsultCta(post) {
+    if (!post.tags || post.tags.indexOf("카드뉴스") === -1) return "";
+    return (
+      '<aside class="consult-cta" aria-labelledby="consult-cta-title">' +
+      '<h2 id="consult-cta-title">우리 회사는 어떻게 적용될까요?</h2>' +
+      "<p>김포세무회계사무소에 문의해 주세요.</p>" +
+      '<div class="consult-cta-actions">' +
+      '<a class="consult-cta-button consult-cta-primary" href="tel:0319997017">전화 상담 031-999-7017</a>' +
+      '<a class="consult-cta-button" href="https://seoup747-stack.github.io/gimpo-tax/">사무소 홈페이지 보기</a>' +
+      "</div></aside>"
+    );
+  }
+
   function getSlug() {
     return new URLSearchParams(window.location.search).get("slug");
   }
@@ -84,7 +98,8 @@
         "</header>" +
         '<div class="post-content">' +
         bodyHtml +
-        "</div>";
+        "</div>" +
+        renderConsultCta(post);
     } catch (err) {
       renderMessage("글을 불러오는 중 문제가 발생했습니다.");
       console.error(err);

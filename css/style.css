@@ -552,6 +552,36 @@ a.tag-badge:hover { border-color: var(--neon-pink); color: var(--neon-pink); }
   filter: drop-shadow(0 0 14px color-mix(in srgb, var(--neon-pink) 35%, transparent));
 }
 
+.consult-cta {
+  max-width: 720px;
+  margin: 2.5rem auto 0;
+  padding: 1.5rem;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: var(--bg-elevated);
+  text-align: center;
+}
+.consult-cta h2 { margin: 0 0 0.5rem; font-size: 1.25rem; }
+.consult-cta p { margin: 0 0 1.25rem; color: var(--text-secondary); }
+.consult-cta-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.75rem;
+}
+.consult-cta-button {
+  flex: 1 1 220px;
+  padding: 0.8rem 1rem;
+  border: 1px solid var(--accent);
+  border-radius: 8px;
+  color: var(--accent);
+  font-weight: 700;
+  text-decoration: none;
+}
+.consult-cta-primary { background: var(--accent); color: var(--bg); }
+.consult-cta-button:hover,
+.consult-cta-button:focus-visible { box-shadow: 0 0 12px var(--accent); }
+
 .post-content {
   max-width: 720px;
   margin: 0 auto;
