@@ -1,6 +1,17 @@
 {
   "posts": [
     {
+      "slug": "outsourcing-invoice",
+      "title": "외주가공비, 세금계산서 없이 송금만 했다면",
+      "date": "2026-12-27",
+      "file": "outsourcing-invoice.md",
+      "summary": "외주처 세금계산서가 빠졌을 때 생기는 부담과 1월 신고 전에 바로잡는 순서를 정리했습니다.",
+      "tags": [
+        "제조업",
+        "김포세무회계사무소"
+      ]
+    },
+    {
       "slug": "factory-scrap-sales",
       "title": "공장 고철 판매대금, 일반 통장으로 받으면 가산세 10%",
       "date": "2026-12-27",
