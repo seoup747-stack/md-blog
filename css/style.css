@@ -46,6 +46,12 @@
   --header-bg: rgba(10, 10, 20, 0.85);
   --card-shadow-ambient: rgba(0, 0, 0, 0.55);
   --on-accent: #05050c;
+
+  /* 글 썸네일 — 다크/라이트 공통 */
+  --thumb-bg: #14283a;
+  --thumb-bg-2: #2b4a5e;
+  --thumb-line: rgba(255, 255, 255, 0.07);
+  --thumb-text: #ffffff;
 }
 
 @media (prefers-color-scheme: light) {
@@ -276,66 +282,66 @@ footer a:hover { text-shadow: 0 0 8px var(--neon-cyan); }
    ========================================================================== */
 .post-list {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
-  gap: 1.4rem;
+  grid-template-columns: repeat(auto-fill, minmax(170px, 1fr));
+  gap: 1.4rem 0.6rem;
 }
 
 .post-card {
-  position: relative;
   display: block;
-  padding: 1.4rem 1.5rem;
-  border: 1px solid var(--border);
-  border-radius: 4px;
-  background: linear-gradient(160deg, var(--bg-elevated), var(--bg-secondary));
+  min-width: 0;
   text-decoration: none;
   color: inherit;
-  overflow: hidden;
-  transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease;
 }
 
-/* 카드마다 네온 컬러를 순환시켜 사이버펑크 느낌을 강화 */
-.post-card:nth-child(3n+1) { --card-neon: var(--neon-cyan); }
-.post-card:nth-child(3n+2) { --card-neon: var(--neon-pink); }
-.post-card:nth-child(3n+3) { --card-neon: var(--neon-purple); }
-
-.post-card::before {
-  content: "";
-  position: absolute;
-  inset: 0;
-  border-radius: 4px;
-  padding: 1px;
-  background: linear-gradient(135deg, var(--card-neon, var(--neon-cyan)), transparent 60%);
-  opacity: 0.55;
-  pointer-events: none;
+/* 정사각형 썸네일: 흰 테두리 안에 큰 글씨. 글자 크기는 썸네일 폭에 비례(cqi) */
+.post-thumb {
+  container-type: inline-size;
+  aspect-ratio: 1;
+  padding: 3.5%;
+  background:
+    repeating-linear-gradient(135deg, transparent 0 14px, var(--thumb-line) 14px 15px),
+    linear-gradient(150deg, var(--thumb-bg-2), var(--thumb-bg) 70%);
+  transition: filter 0.18s ease;
 }
 
-.post-card:hover {
-  transform: translateY(-3px);
-  border-color: var(--card-neon, var(--neon-cyan));
-  box-shadow: 0 0 0 1px var(--card-neon, var(--neon-cyan)), 0 12px 32px var(--card-shadow-ambient),
-    0 0 24px color-mix(in srgb, var(--card-neon, var(--neon-cyan)) 45%, transparent);
+.post-thumb-text {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  height: 100%;
+  border: 3cqi solid var(--thumb-text);
+  color: var(--thumb-text);
+  font-size: 12cqi;
+  font-weight: 700;
+  line-height: 1.45;
+  letter-spacing: -0.05em;
+  text-align: center;
+  word-break: keep-all;
 }
+
+.post-card:hover .post-thumb { filter: brightness(1.25); }
+.post-card:focus-visible { outline: 2px solid var(--neon-cyan); outline-offset: 3px; }
 
 .post-card h2 {
-  margin: 0.2rem 0 0.5rem;
-  font-size: 1.1rem;
+  margin: 0.6rem 0 0.1rem;
+  font-size: 0.95rem;
+  font-weight: 600;
   line-height: 1.4;
   color: var(--text);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
 }
 
 .post-meta {
   font-size: 0.78rem;
-  color: var(--card-neon, var(--neon-cyan));
+  color: var(--neon-cyan);
   text-transform: uppercase;
   letter-spacing: 0.06em;
   font-family: ui-monospace, SFMono-Regular, "Cascadia Code", Consolas, monospace;
 }
 
-.post-summary {
-  margin: 0;
-  color: var(--text-secondary);
-  font-size: 0.92rem;
-}
+.post-card .post-meta { color: var(--text-secondary); }
 
 /* 첫 화면 섹션 (미국 증시 브리핑 / 카드뉴스 — 각 최신 몇 개만) */
 .home-sections {
@@ -711,6 +717,5 @@ a.tag-badge:hover { border-color: var(--neon-pink); color: var(--neon-pink); }
   .site-header { padding: 0.9rem 1rem; }
   .site-title { font-size: 1.05rem; }
   .post-header h1 { font-size: 1.5rem; }
-  .post-card { padding: 1.1rem; }
-  .post-list { grid-template-columns: 1fr; }
+  .post-list { grid-template-columns: 1fr 1fr; }
 }

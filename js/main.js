@@ -106,34 +106,31 @@
       });
   }
 
-  function renderTagBadges(post) {
-    if (!post.tags || !post.tags.length) return "";
-    return (
-      '<div class="post-tags">' +
-      post.tags
-        .map(function (t) {
-          return '<span class="tag-badge">' + escapeHtml(t) + "</span>";
-        })
-        .join("") +
-      "</div>"
-    );
+  // 썸네일 문구: manifest의 thumb(줄바꿈 \n)를 쓰고, 없으면 제목을 ": "나 " · "에서 나눈다.
+  function thumbLines(post) {
+    return post.thumb ? post.thumb.split("\n") : post.title.split(/: | · /);
   }
 
   function renderCard(post) {
     return (
       '<a class="post-card" href="post.html?slug=' +
       encodeURIComponent(post.slug) +
+      '" title="' +
+      escapeHtml(post.title) +
       '">' +
-      '<div class="post-meta">' +
-      formatDate(post.date) +
-      "</div>" +
+      '<div class="post-thumb" aria-hidden="true"><div class="post-thumb-text">' +
+      thumbLines(post)
+        .map(function (line) {
+          return "<span>" + escapeHtml(line) + "</span>";
+        })
+        .join("") +
+      "</div></div>" +
       "<h2>" +
       escapeHtml(post.title) +
       "</h2>" +
-      (post.summary
-        ? '<p class="post-summary">' + escapeHtml(post.summary) + "</p>"
-        : "") +
-      renderTagBadges(post) +
+      '<div class="post-meta">' +
+      formatDate(post.date) +
+      "</div>" +
       "</a>"
     );
   }
@@ -142,9 +139,9 @@
   // 브리핑이 목록을 뒤덮지 않도록 섹션별로 최신 글 몇 개만 보여주고, 나머지는
   // "전체 보기"(= 해당 태그 필터)로 넘긴다.
   var HOME_SECTIONS = [
-    { title: "제조업 세무", tag: "제조업", limit: 3 },
-    { title: "카드뉴스", tag: "카드뉴스", limit: 3 },
-    { title: "미국 증시 브리핑", tag: "미국증시", limit: 3 },
+    { title: "제조업 세무", tag: "제조업", limit: 5 },
+    { title: "카드뉴스", tag: "카드뉴스", limit: 5 },
+    { title: "미국 증시 브리핑", tag: "미국증시", limit: 5 },
   ];
 
   function setTag(tag) {
