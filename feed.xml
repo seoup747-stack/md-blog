@@ -5,7 +5,7 @@
     <link>https://seoup747-stack.github.io/md-blog</link>
     <description>마크다운으로 쓰고 정적으로 배포하는 블로그</description>
     <language>ko</language>
-    <lastBuildDate>Sat, 26 Dec 2026 16:50:03 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 23:11:38 GMT</lastBuildDate>
     <item>
       <title>안 팔리는 재고, 버리기 전에 증거부터 남기세요</title>
       <link>https://seoup747-stack.github.io/md-blog/post.html?slug=inventory-disposal</link>
@@ -32,6 +32,15 @@
       <description>제조업체가 고철을 팔 때 필요한 스크랩등거래계좌와 세금계산서, 결산 전에 매출 누락을 찾는 방법을 정리했습니다.</description>
       <category>제조업</category>
       <category>김포세무회계사무소</category>
+    </item>
+    <item>
+      <title>미국 증시 브리핑 · 2026-12-27</title>
+      <link>https://seoup747-stack.github.io/md-blog/post.html?slug=us-market-2026-12-27</link>
+      <guid isPermaLink="false">us-market-2026-12-27</guid>
+      <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
+      <description>주말 휴장 — 가장 최근 거래일인 12/24(목) 크리스마스 이브 단축거래에서 S&amp;P500·다우는 상승(각각 +0.71%, +0.86%)했지만 반도체지수(SOX)는 수출통제법 불확실성에 0.90% 하락. 트럼프 대통령의 서명 시점과 월요일(12/28) 재개장이 관전 포인트.</description>
+      <category>미국증시</category>
+      <category>시황브리핑</category>
     </item>
     <item>
       <title>미국 증시 브리핑 · 2026-12-26</title>
