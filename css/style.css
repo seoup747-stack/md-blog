@@ -277,7 +277,7 @@ footer a {
 }
 footer a:hover { text-shadow: 0 0 8px var(--neon-cyan); }
 
-/* 첫 화면 하단 사무소 안내 */
+/* 하단 사무소 안내 (index.html, post.html 공통) */
 .office-info {
   display: flex;
   flex-wrap: wrap;
