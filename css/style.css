@@ -651,6 +651,15 @@ a.tag-badge:hover { border-color: var(--neon-pink); color: var(--neon-pink); }
   margin: 1.5rem 0;
 }
 
+.post-content .video-short {
+  display: block;
+  width: min(100%, 320px);
+  aspect-ratio: 9 / 16;
+  margin: 0 auto 1.6rem;
+  border: 0;
+  border-radius: 12px;
+}
+
 .post-content code {
   background: var(--code-bg);
   color: var(--neon-green);
