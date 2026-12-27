@@ -1,6 +1,18 @@
 {
   "posts": [
     {
+      "slug": "year-end-tax-factory",
+      "title": "공장 직원 연말정산, 빠뜨리기 쉬운 3가지",
+      "thumb": "공장 직원\n연말정산",
+      "date": "2026-12-28",
+      "file": "year-end-tax-factory.md",
+      "summary": "중소기업 취업자 감면, 월세, 초등 1·2학년 예체능 학원비와 회사가 챙길 날짜를 정리했습니다.",
+      "tags": [
+        "제조업",
+        "김포세무회계사무소"
+      ]
+    },
+    {
       "slug": "inventory-disposal",
       "title": "안 팔리는 재고, 버리기 전에 증거부터 남기세요",
       "thumb": "안 팔리는 재고\n버리기 전에",
